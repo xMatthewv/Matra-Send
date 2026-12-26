@@ -1,5 +1,7 @@
 # Matra Send
 
+> **Matra Send is now part of [Matra Connect](https://github.com/xMatthewv/Matra-Connect).** Connect sends files both ways and shows your phone's screen on your PC. It copies your Matra Send settings the first time it opens.
+
 **Send photos, videos and files between your phone and your PC.**
 
 Point your phone's camera at the code on your PC, tap the link and pick what to send. There's no app to install on the phone, and nothing goes through the internet.
